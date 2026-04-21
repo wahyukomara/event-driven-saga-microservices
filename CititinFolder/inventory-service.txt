@@ -1,0 +1,285 @@
+PS D:\Tutorial\Antigrapity\AS400-CIF\java\microservice> mvn spring-boot:run -pl inventory-service
+>> 
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------< com.wkom.microservices:inventory-service >--------------
+[INFO] Building inventory-service 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.4:run (default-cli) > test-compile @ inventory-service >>>
+[INFO] 
+[INFO] --- resources:3.3.0:resources (default-resources) @ inventory-service ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 1 resource
+[INFO]
+[INFO] --- compiler:3.10.1:compile (default-compile) @ inventory-service ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO]
+[INFO] --- resources:3.3.0:testResources (default-testResources) @ inventory-s
+
+[INFO]
+[INFO] --- compiler:3.10.1:testCompile (default-testCompile) @ inventory-service ---
+[INFO] No sources to compile
+[INFO]
+[INFO] <<< spring-boot:3.2.4:run (default-cli) < test-compile @ inventory-service <<<
+[INFO]
+[INFO]
+[INFO] --- spring-boot:3.2.4:run (default-cli) @ inventory-service ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.4)
+
+2026-04-21T08:04:22.556+07:00  INFO 7712 --- [inventory-service] [           main] c.wkom.inventory.InventoryApplication    : Starting InventoryApplication using Java 21.0.10 with PID 7712 (D:\Tutorial\Antigrapity\AS400-CIF\java\microservice\inventory-service\target\classes started by LENOVO in D:\Tutorial\Antigrapity\AS400-CIF\java\microservice\inventory-service)
+2026-04-21T08:04:22.558+07:00  INFO 7712 --- [inventory-service] [           main] c.wkom.inventory.InventoryApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T08:04:22.993+07:00  INFO 7712 --- [inventory-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.       
+2026-04-21T08:04:23.029+07:00  INFO 7712 --- [inventory-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 31 ms. Found 1 JPA repository interface.
+2026-04-21T08:04:23.408+07:00  INFO 7712 --- [inventory-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-04-21T08:04:23.417+07:00  INFO 7712 --- [inventory-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-21T08:04:23.418+07:00  INFO 7712 --- [inventory-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-04-21T08:04:23.464+07:00  INFO 7712 --- [inventory-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-21T08:04:23.464+07:00  INFO 7712 --- [inventory-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 876 ms    
+2026-04-21T08:04:23.568+07:00  INFO 7712 --- [inventory-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-21T08:04:23.604+07:00  INFO 7712 --- [inventory-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-21T08:04:23.627+07:00  INFO 7712 --- [inventory-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-21T08:04:23.770+07:00  INFO 7712 --- [inventory-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-21T08:04:23.783+07:00  INFO 7712 --- [inventory-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-21T08:04:23.924+07:00  INFO 7712 --- [inventory-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4e5c8ef3
+2026-04-21T08:04:23.926+07:00  INFO 7712 --- [inventory-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-21T08:04:24.483+07:00  INFO 7712 --- [inventory-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table inventory (product_id bigint not null, available_quantity integer, primary key (product_id))
+2026-04-21T08:04:24.545+07:00  INFO 7712 --- [inventory-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-21T08:04:24.768+07:00  WARN 7712 --- [inventory-service] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-21T08:04:25.067+07:00  INFO 7712 --- [inventory-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path ''
+2026-04-21T08:04:25.098+07:00  INFO 7712 --- [inventory-service] [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values:
+        allow.auto.create.topics = true
+        auto.commit.interval.ms = 5000
+        auto.include.jmx.reporter = true
+        auto.offset.reset = earliest
+        bootstrap.servers = [localhost:9092]
+        check.crcs = true
+        client.dns.lookup = use_all_dns_ips
+        client.id = consumer-inventory-group-1
+        client.rack =
+        connections.max.idle.ms = 540000
+        default.api.timeout.ms = 60000
+        enable.auto.commit = false
+        exclude.internal.topics = true
+        fetch.max.bytes = 52428800
+        fetch.max.wait.ms = 500
+        fetch.min.bytes = 1
+        group.id = inventory-group
+        group.instance.id = null
+        heartbeat.interval.ms = 3000
+        interceptor.classes = []
+        internal.leave.group.on.close = true
+        internal.throw.on.fetch.stable.offset.unsupported = false
+        isolation.level = read_uncommitted
+        key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer       
+        max.partition.fetch.bytes = 1048576
+        max.poll.interval.ms = 300000
+        max.poll.records = 500
+        metadata.max.age.ms = 300000
+        metric.reporters = []
+        metrics.num.samples = 2
+        metrics.recording.level = INFO
+        metrics.sample.window.ms = 30000
+        partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+        receive.buffer.bytes = 65536
+        reconnect.backoff.max.ms = 1000
+        reconnect.backoff.ms = 50
+        request.timeout.ms = 30000
+        retry.backoff.ms = 100
+        sasl.client.callback.handler.class = null
+        sasl.jaas.config = null
+        sasl.kerberos.kinit.cmd = /usr/bin/kinit
+        sasl.kerberos.min.time.before.relogin = 60000
+        sasl.kerberos.service.name = null
+        sasl.kerberos.ticket.renew.jitter = 0.05
+        sasl.kerberos.ticket.renew.window.factor = 0.8
+        sasl.login.callback.handler.class = null
+        sasl.login.class = null
+        sasl.login.connect.timeout.ms = null
+        sasl.login.read.timeout.ms = null
+        sasl.login.refresh.buffer.seconds = 300
+        sasl.login.refresh.min.period.seconds = 60
+        sasl.login.refresh.window.factor = 0.8
+        sasl.login.refresh.window.jitter = 0.05
+        sasl.login.retry.backoff.max.ms = 10000
+        sasl.login.retry.backoff.ms = 100
+        sasl.mechanism = GSSAPI
+        sasl.oauthbearer.clock.skew.seconds = 30
+        sasl.oauthbearer.expected.audience = null
+        sasl.oauthbearer.expected.issuer = null
+        sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+        sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+        sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+        sasl.oauthbearer.jwks.endpoint.url = null
+        sasl.oauthbearer.scope.claim.name = scope
+        sasl.oauthbearer.sub.claim.name = sub
+        sasl.oauthbearer.token.endpoint.url = null
+        security.protocol = PLAINTEXT
+        security.providers = null
+        send.buffer.bytes = 131072
+        session.timeout.ms = 45000
+        socket.connection.setup.timeout.max.ms = 30000
+        socket.connection.setup.timeout.ms = 10000
+        ssl.cipher.suites = null
+        ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+        ssl.endpoint.identification.algorithm = https
+        ssl.engine.factory.class = null
+        ssl.key.password = null
+        ssl.keymanager.algorithm = SunX509
+        ssl.keystore.certificate.chain = null
+        ssl.keystore.key = null
+        ssl.keystore.location = null
+        ssl.keystore.password = null
+        ssl.keystore.type = JKS
+        ssl.protocol = TLSv1.3
+        ssl.provider = null
+        ssl.secure.random.implementation = null
+        ssl.trustmanager.algorithm = PKIX
+        ssl.truststore.certificates = null
+        ssl.truststore.location = null
+        ssl.truststore.password = null
+        ssl.truststore.type = JKS
+        value.deserializer = class org.springframework.kafka.support.serializer.JsonDeserializer
+
+2026-04-21T08:04:25.245+07:00  INFO 7712 --- [inventory-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.6.1
+2026-04-21T08:04:25.246+07:00  INFO 7712 --- [inventory-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 5e3c2b738d253ff5
+2026-04-21T08:04:25.246+07:00  INFO 7712 --- [inventory-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1776733465244
+2026-04-21T08:04:25.249+07:00  INFO 7712 --- [inventory-service] [           main] fkaConsumerFactory$ExtendedKafkaConsumer : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Subscribed to topic(s): order-events
+2026-04-21T08:04:25.265+07:00  INFO 7712 --- [inventory-service] [           main] c.wkom.inventory.InventoryApplication    : Started InventoryApplication in 3.036 seconds (process running for 3.298)
+2026-04-21T08:04:25.487+07:00  WARN 7712 --- [inventory-service] [        kafka-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Error while fetching metadata with correlation id 2 : {order-events=UNKNOWN_TOPIC_OR_PARTITION}
+2026-04-21T08:04:25.488+07:00  INFO 7712 --- [inventory-service] [        kafka-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Cluster ID: Some(5L6g3nShT-eMCtK--X86sw)
+2026-04-21T08:04:25.489+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-21T08:04:25.492+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] (Re-)joining group
+2026-04-21T08:04:25.528+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Request joining group due to: need to re-join with the given member-id: consumer-inventory-group-1-fb0d1c71-b68f-4a86-ae45-b54a786ef5af
+2026-04-21T08:04:25.529+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Request joining group due to: rebalance failed due to 'The group member needs to have a valid member id before actually entering a consumer group.' (MemberIdRequiredException)
+2026-04-21T08:04:25.529+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] (Re-)joining group
+2026-04-21T08:04:28.535+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Successfully joined group with generation Generation{generationId=1, memberId='consumer-inventory-group-1-fb0d1c71-b68f-4a86-ae45-b54a786ef5af', protocol='range'}
+2026-04-21T08:04:28.540+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Finished assignment for group at generation 1: {consumer-inventory-group-1-fb0d1c71-b68f-4a86-ae45-b54a786ef5af=Assignment(partitions=[order-events-0])}
+2026-04-21T08:04:28.546+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Successfully synced group in generation Generation{generationId=1, memberId='consumer-inventory-group-1-fb0d1c71-b68f-4a86-ae45-b54a786ef5af', protocol='range'}
+2026-04-21T08:04:28.547+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Notifying assignor about the new Assignment(partitions=[order-events-0])
+2026-04-21T08:04:28.549+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Adding newly assigned partitions: order-events-0
+2026-04-21T08:04:28.558+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Found no committed offset for partition order-events-0
+2026-04-21T08:04:28.564+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Resetting offset for partition order-events-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+2026-04-21T08:04:28.565+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.s.k.l.KafkaMessageListenerContainer    : inventory-group: partitions assigned: [order-events-0]
+2026-04-21T08:13:25.981+07:00  INFO 7712 --- [inventory-service] [        kafka-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-inventory-group-1, groupId=inventory-group] Node -1 disconnected.
+2026-04-21T08:32:10.632+07:00  INFO 7712 --- [inventory-service] [        kafka-1] c.w.i.consumer.InventoryConsumer         : Received OrderEvent: OrderEvent(orderId=d2df4901-c361-4c9b-acc8-9f29582c2794, productId=1, quantity=5, status=PENDING)
+2026-04-21T08:32:10.696+07:00  INFO 7712 --- [inventory-service] [        kafka-1] c.w.inventory.service.InventoryService   : Processing order for inventory: OrderEvent(orderId=d2df4901-c361-4c9b-acc8-9f29582c2794, productId=1, quantity=5, status=PENDING)
+Hibernate: select i1_0.product_id,i1_0.available_quantity from inventory i1_0 where i1_0.product_id=?
+Hibernate: select i1_0.product_id,i1_0.available_quantity from inventory i1_0 where i1_0.product_id=?
+2026-04-21T08:32:10.865+07:00  INFO 7712 --- [inventory-service] [        kafka-1] c.w.inventory.service.InventoryService   : Stock reserved for order d2df4901-c361-4c9b-acc8-9f29582c2794     
+2026-04-21T08:32:10.882+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values:
+        acks = -1
+        auto.include.jmx.reporter = true
+        batch.size = 16384
+        bootstrap.servers = [localhost:9092]
+        buffer.memory = 33554432
+        client.dns.lookup = use_all_dns_ips
+        client.id = producer-1
+        compression.type = none
+        connections.max.idle.ms = 540000
+        delivery.timeout.ms = 120000
+        enable.idempotence = true
+        interceptor.classes = []
+        key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+        linger.ms = 0
+        max.block.ms = 60000
+        max.in.flight.requests.per.connection = 5
+        max.request.size = 1048576
+        metadata.max.age.ms = 300000
+        metadata.max.idle.ms = 300000
+        metric.reporters = []
+        metrics.num.samples = 2
+        metrics.recording.level = INFO
+        metrics.sample.window.ms = 30000
+        partitioner.adaptive.partitioning.enable = true
+        partitioner.availability.timeout.ms = 0
+        partitioner.class = null
+        partitioner.ignore.keys = false
+        receive.buffer.bytes = 32768
+        reconnect.backoff.max.ms = 1000
+        reconnect.backoff.ms = 50
+        request.timeout.ms = 30000
+        retries = 2147483647
+        retry.backoff.ms = 100
+        sasl.client.callback.handler.class = null
+        sasl.jaas.config = null
+        sasl.kerberos.kinit.cmd = /usr/bin/kinit
+        sasl.kerberos.min.time.before.relogin = 60000
+        sasl.kerberos.service.name = null
+        sasl.kerberos.ticket.renew.jitter = 0.05
+        sasl.kerberos.ticket.renew.window.factor = 0.8
+        sasl.login.callback.handler.class = null
+        sasl.login.class = null
+        sasl.login.connect.timeout.ms = null
+        sasl.login.read.timeout.ms = null
+        sasl.login.refresh.buffer.seconds = 300
+        sasl.login.refresh.min.period.seconds = 60
+        sasl.login.refresh.window.factor = 0.8
+        sasl.login.refresh.window.jitter = 0.05
+        sasl.login.retry.backoff.max.ms = 10000
+        sasl.login.retry.backoff.ms = 100
+        sasl.mechanism = GSSAPI
+        sasl.oauthbearer.clock.skew.seconds = 30
+        sasl.oauthbearer.expected.audience = null
+        sasl.oauthbearer.expected.issuer = null
+        sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+        sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+        sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+        sasl.oauthbearer.jwks.endpoint.url = null
+        sasl.oauthbearer.scope.claim.name = scope
+        sasl.oauthbearer.sub.claim.name = sub
+        sasl.oauthbearer.token.endpoint.url = null
+        security.protocol = PLAINTEXT
+        security.providers = null
+        send.buffer.bytes = 131072
+        socket.connection.setup.timeout.max.ms = 30000
+        socket.connection.setup.timeout.ms = 10000
+        ssl.cipher.suites = null
+        ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+        ssl.endpoint.identification.algorithm = https
+        ssl.engine.factory.class = null
+        ssl.key.password = null
+        ssl.keymanager.algorithm = SunX509
+        ssl.keystore.certificate.chain = null
+        ssl.keystore.key = null
+        ssl.keystore.location = null
+        ssl.keystore.password = null
+        ssl.keystore.type = JKS
+        ssl.protocol = TLSv1.3
+        ssl.provider = null
+        ssl.secure.random.implementation = null
+        ssl.trustmanager.algorithm = PKIX
+        ssl.truststore.certificates = null
+        ssl.truststore.location = null
+        ssl.truststore.password = null
+        ssl.truststore.type = JKS
+        transaction.timeout.ms = 60000
+        transactional.id = null
+        value.serializer = class org.springframework.kafka.support.serializer.JsonSerializer    
+
+2026-04-21T08:32:10.907+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Instantiated an idempotent producer.
+2026-04-21T08:32:10.941+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.6.1
+2026-04-21T08:32:10.941+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 5e3c2b738d253ff5
+2026-04-21T08:32:10.941+07:00  INFO 7712 --- [inventory-service] [        kafka-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1776735130941
+2026-04-21T08:32:10.955+07:00  INFO 7712 --- [inventory-service] [ad | producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=producer-1] Cluster ID: Some(5L6g3nShT-eMCtK--X86sw)
+2026-04-21T08:32:10.957+07:00  INFO 7712 --- [inventory-service] [ad | producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=producer-1] ProducerId set to 1 with epoch 0   
+Hibernate: insert into inventory (available_quantity,product_id) values (?,?)
+2026-04-21T08:35:45.104+07:00  INFO 7712 --- [inventory-service] [        kafka-1] c.w.i.consumer.InventoryConsumer         : Received OrderEvent: OrderEvent(orderId=575a0662-e97e-4df6-a25f-2f5517db46e7, productId=1, quantity=999, status=PENDING)
+2026-04-21T08:35:45.108+07:00  INFO 7712 --- [inventory-service] [        kafka-1] c.w.inventory.service.InventoryService   : Processing order for inventory: OrderEvent(orderId=575a0662-e97e-4df6-a25f-2f5517db46e7, productId=1, quantity=999, status=PENDING)
+Hibernate: select i1_0.product_id,i1_0.available_quantity from inventory i1_0 where i1_0.product_id=?
+2026-04-21T08:35:45.119+07:00  WARN 7712 --- [inventory-service] [        kafka-1] c.w.inventory.service.InventoryService   : Insufficient stock for order 575a0662-e97e-4df6-a25f-2f5517db46e7 
+2026-04-21T08:41:11.030+07:00  INFO 7712 --- [inventory-service] [ad | producer-1] org.apache.kafka.clients.NetworkClient   : c56a21e, productId=1, quantity=2, status=PENDING)
+2026-04-21T11:16:10.941+07:00  INFO 7712 --- [inventory-service] [        kafka-1] c.w.inventory.service.InventoryService   : Processing order for inventory: OrderEvent(orderId=b040382d-3ec5-4d3b-96a2-7f07cc56a21e, productId=1, quantity=2, status=PENDING)
+Hibernate: select i1_0.product_id,i1_0.available_quantity from inventory i1_0 where i1_0.product_id=?
+2026-04-21T11:16:11.029+07:00  INFO 7712 --- [inventory-service] [        kafka-1] c.w.inventory.service.InventoryService   : Stock reserved for order b040382d-3ec5-4d3b-96a2-7f07cc56a21e
+Hibernate: update inventory set available_quantity=? where product_id=?
